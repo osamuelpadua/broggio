@@ -1525,6 +1525,69 @@ body::-webkit-scrollbar-thumb:hover {
   }
 }
 
+/* ===== EQUIPAMENTO: MACA DE FLEXO-DISTRAÇÃO (coluna) ===== */
+.equipment-block .condition-inner {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+}
+
+.equipment-media {
+  max-width: 460px;
+  width: 100%;
+  justify-self: center;
+}
+
+.equipment-media .condition-img {
+  aspect-ratio: 4 / 5;
+  object-position: center 40%;
+}
+
+.equipment-block .tagline {
+  margin-bottom: -12px;
+}
+
+.equipment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.equipment-list li {
+  position: relative;
+  padding-left: 32px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--primary);
+}
+
+.equipment-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M11 18l5 5 9-10' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+
+@media (max-width: 820px) {
+  .equipment-block .condition-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-media {
+    max-width: 380px;
+  }
+
+  .equipment-list {
+    justify-items: start;
+    text-align: left;
+  }
+}
+
 /* ===== PROFILE BLOCK ===== */
 .profile-block {
   background: var(--white);
