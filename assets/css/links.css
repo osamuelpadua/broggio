@@ -1,0 +1,45 @@
+/* Páginas de links (bio do Instagram) das doutoras */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --primary: #194461;
+  --deep: #123448;
+  --accent: #C9A982;
+  --sand: #D8C7B1;
+  --paper: #F5F1EA;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: 'Playfair Display', Georgia, serif;
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  color: var(--paper);
+  background: radial-gradient(120% 60% at 50% 0%, #245A7D 0%, #194461 45%, #0F2C3D 100%) fixed;
+  -webkit-font-smoothing: antialiased;
+}
+.lk { max-width: 460px; margin: 0 auto; padding: 48px 20px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.lk-foto { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; object-position: top;
+  box-shadow: 0 0 0 3px #123448, 0 0 0 5px var(--accent), 0 18px 40px -12px rgba(0, 0, 0, .6); }
+.lk h1 { margin-top: 20px; font-family: var(--font-display); font-size: 28px; font-weight: 600; line-height: 1.2; color: #FFFFFF; }
+.lk-reg { margin-top: 8px; font-size: 11.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--sand); }
+.lk-lista { list-style: none; width: 100%; display: grid; gap: 12px; margin-top: 32px; }
+.lk-btn { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 62px; padding: 10px 18px 10px 12px; border-radius: 18px; text-align: left; text-decoration: none;
+  color: var(--paper); background: rgba(245, 241, 234, .06); border: 1px solid rgba(245, 241, 234, .12);
+  transition: background .2s, border-color .2s, transform .2s var(--ease-out); }
+.lk-btn:hover { background: rgba(245, 241, 234, .1); border-color: rgba(201, 169, 130, .45); transform: translateY(-2px); }
+.lk-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.lk-ico { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; color: var(--sand); background: rgba(201, 169, 130, .14); }
+.lk-ico svg { width: 21px; height: 21px; }
+.lk-txt { flex: 1; display: grid; gap: 2px; }
+.lk-txt strong { font-size: 15px; font-weight: 600; }
+.lk-txt small { font-size: 12.5px; color: rgba(245, 241, 234, .62); }
+.lk-seta { width: 18px; height: 18px; flex: none; opacity: .5; }
+.lk-btn--destaque { color: #123448; background: linear-gradient(135deg, #E4D2B6 0%, #C9A982 55%, #B08E63 100%); border: 0; box-shadow: 0 14px 30px -14px rgba(201, 169, 130, .7); }
+.lk-btn--destaque:hover { background: linear-gradient(135deg, #E4D2B6 0%, #C9A982 55%, #B08E63 100%); }
+.lk-btn--destaque .lk-ico { color: #123448; background: rgba(255, 255, 255, .35); }
+.lk-btn--destaque .lk-txt small { color: rgba(18, 52, 72, .72); }
+.lk-btn--destaque .lk-seta { opacity: .7; }
+.lk-rodape { margin-top: 40px; display: grid; gap: 14px; justify-items: center; font-size: 12.5px; line-height: 1.6; color: rgba(245, 241, 234, .55); }
+.lk-rodape img { height: 40px; width: auto; opacity: .9; }
+.lk-bio { max-width: 360px; font-size: 13px; line-height: 1.7; color: rgba(245, 241, 234, .7); }
+@media (prefers-reduced-motion: reduce) { .lk-btn { transition: none; } .lk-btn:hover { transform: none; } }
