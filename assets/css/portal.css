@@ -162,6 +162,28 @@
   transform: translateY(-2px);
 }
 
+/* Endereço e telefone */
+.pt-contato {
+  display: flex;
+  flex-direction: column;
+  align-items: inherit;
+  gap: 6px;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.pt-contato a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.22s;
+}
+
+.pt-contato a:hover {
+  color: var(--primary);
+}
+
 /* ===== CAMINHOS ===== */
 .pt-paths {
   grid-area: paths;
@@ -407,6 +429,7 @@
     border-top: 0;
     gap: 12px;
   }
+  .pt-contato { text-align: center; }
 }
 
 @media (max-width: 600px) {

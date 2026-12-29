@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Acupuntura em Piracicaba | Dra. Lívia Broggio – Clínica Broggio</title>
   <meta name="description" content="Acupuntura em Piracicaba com a Dra. Lívia Broggio, fisioterapeuta pós-graduada em Acupuntura Sistêmica (CREFITO 265343). Tratamento individualizado para ansiedade, estresse, enxaqueca, dores musculares e distúrbios do sono na Clínica Broggio, Vila Rezende.">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://clinicabroggio.com.br/acupuntura/">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:type" content="website">
@@ -25,12 +25,17 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "MedicalBusiness",
-          "@id": "https://clinicabroggio.com.br/acupuntura/#business",
+          "@type": "MedicalClinic",
+          "@id": "https://clinicabroggio.com.br/#clinica",
           "name": "Clínica Broggio Fisioterapia Integrada",
-          "image": "https://clinicabroggio.com.br/assets/img/acupuntura/perfil-livia.jpg",
+          "alternateName": "Clínica Broggio",
+          "url": "https://clinicabroggio.com.br/",
+          "description": "Clínica de fisioterapia em Piracicaba - SP com tratamento da coluna, acupuntura e Pilates.",
+          "logo": "https://clinicabroggio.com.br/assets/brand/logo.svg",
+          "image": "https://clinicabroggio.com.br/assets/img/og/og-portal.jpg",
           "telephone": "+55-19-99115-3569",
           "priceRange": "$$",
+          "medicalSpecialty": "https://schema.org/Physiotherapy",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "R. Rafael Aloisi, 287 - Vila Rezende",
@@ -39,25 +44,186 @@
             "postalCode": "13405-205",
             "addressCountry": "BR"
           },
+          "hasMap": "https://maps.google.com/?q=R.%20Rafael%20Aloisi,%20287%20-%20Vila%20Rezende,%20Piracicaba%20-%20SP,%2013405-205",
+          "areaServed": {
+            "@type": "City",
+            "name": "Piracicaba"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Agendamento",
+            "telephone": "+55-19-99115-3569",
+            "url": "https://wa.me/5519991153569",
+            "availableLanguage": "pt-BR"
+          },
+          "employee": [
+            {
+              "@id": "https://clinicabroggio.com.br/#janete-broggio"
+            },
+            {
+              "@id": "https://clinicabroggio.com.br/#livia-broggio"
+            }
+          ],
+          "availableService": [
+            {
+              "@id": "https://clinicabroggio.com.br/coluna/#servico"
+            },
+            {
+              "@id": "https://clinicabroggio.com.br/acupuntura/#servico"
+            }
+          ],
           "sameAs": [
             "https://www.instagram.com/clinicabroggio/"
           ]
         },
         {
-          "@type": "Physician",
-          "@id": "https://clinicabroggio.com.br/acupuntura/#physician",
-          "name": "Dra. Lívia Broggio",
+          "@type": "WebSite",
+          "@id": "https://clinicabroggio.com.br/#website",
+          "url": "https://clinicabroggio.com.br/",
+          "name": "Clínica Broggio Fisioterapia Integrada",
+          "alternateName": "Clínica Broggio",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://clinicabroggio.com.br/#clinica"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://clinicabroggio.com.br/acupuntura/#pagina",
+          "url": "https://clinicabroggio.com.br/acupuntura/",
+          "name": "Acupuntura em Piracicaba | Dra. Lívia Broggio – Clínica Broggio",
+          "description": "Acupuntura em Piracicaba com a Dra. Lívia Broggio, fisioterapeuta pós-graduada em Acupuntura Sistêmica (CREFITO 265343). Tratamento individualizado para ansiedade, estresse, enxaqueca, dores musculares e distúrbios do sono na Clínica Broggio, Vila Rezende.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://clinicabroggio.com.br/#website"
+          },
+          "about": {
+            "@id": "https://clinicabroggio.com.br/acupuntura/#servico"
+          },
+          "primaryImageOfPage": "https://clinicabroggio.com.br/assets/img/og/og-acupuntura.jpg",
+          "breadcrumb": {
+            "@id": "https://clinicabroggio.com.br/acupuntura/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://clinicabroggio.com.br/#livia-broggio",
+          "name": "Lívia Broggio",
+          "honorificPrefix": "Dra.",
+          "jobTitle": "Fisioterapeuta",
+          "url": "https://clinicabroggio.com.br/acupuntura/",
           "image": "https://clinicabroggio.com.br/assets/img/acupuntura/perfil-livia.jpg",
-          "medicalSpecialty": "Physiotherapy",
-          "description": "Fisioterapeuta pós-graduada em Acupuntura Sistêmica, em Piracicaba - SP, com abordagem individualizada para dores, tensões musculares, dores de cabeça, alterações do sono, estresse e ansiedade.",
+          "description": "Fisioterapeuta pós-graduada em Acupuntura Sistêmica, em Piracicaba - SP, com abordagem individualizada.",
           "identifier": {
             "@type": "PropertyValue",
             "propertyID": "CREFITO",
             "value": "265343"
           },
+          "knowsAbout": [
+            "Acupuntura Sistêmica",
+            "Ansiedade e estresse",
+            "Enxaqueca e dores de cabeça",
+            "Dores musculares e articulares",
+            "Distúrbios do sono"
+          ],
           "worksFor": {
-            "@id": "https://clinicabroggio.com.br/acupuntura/#business"
+            "@id": "https://clinicabroggio.com.br/#clinica"
           }
+        },
+        {
+          "@type": "MedicalTherapy",
+          "@id": "https://clinicabroggio.com.br/acupuntura/#servico",
+          "name": "Acupuntura",
+          "description": "Acupuntura com avaliação individualizada, com agulhas ou laser de baixa potência.",
+          "url": "https://clinicabroggio.com.br/acupuntura/",
+          "relevantSpecialty": "https://schema.org/Physiotherapy",
+          "indication": [
+            {
+              "@type": "MedicalIndication",
+              "name": "Ansiedade e estresse"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Enxaqueca e dores de cabeça"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Dores musculares e articulares"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Distúrbios do sono"
+            }
+          ]
+        },
+        {
+          "@type": "MedicalTherapy",
+          "@id": "https://clinicabroggio.com.br/coluna/#servico",
+          "name": "Fisioterapia para a coluna",
+          "description": "Tratamento fisioterapêutico especializado da coluna, com avaliação individualizada, terapia manual, exercícios e maca de flexo-distração.",
+          "url": "https://clinicabroggio.com.br/coluna/",
+          "relevantSpecialty": "https://schema.org/Physiotherapy",
+          "indication": [
+            {
+              "@type": "MedicalIndication",
+              "name": "Hérnia de disco"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Dor lombar"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Dor no nervo ciático"
+            },
+            {
+              "@type": "MedicalIndication",
+              "name": "Dor cervical"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://clinicabroggio.com.br/#janete-broggio",
+          "name": "Janete Broggio",
+          "honorificPrefix": "Dra.",
+          "jobTitle": "Fisioterapeuta",
+          "url": "https://clinicabroggio.com.br/coluna/",
+          "image": "https://clinicabroggio.com.br/assets/img/coluna/perfil-janete.jpg",
+          "description": "Fisioterapeuta com experiência no tratamento de dores e disfunções musculoesqueléticas e atuação especial no cuidado da coluna vertebral, em Piracicaba - SP.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "CREFITO",
+            "value": "2952"
+          },
+          "knowsAbout": [
+            "Hérnia de disco",
+            "Dor lombar",
+            "Dor no nervo ciático",
+            "Dor cervical",
+            "Flexo-distração"
+          ],
+          "worksFor": {
+            "@id": "https://clinicabroggio.com.br/#clinica"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://clinicabroggio.com.br/acupuntura/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Clínica Broggio",
+              "item": "https://clinicabroggio.com.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Acupuntura",
+              "item": "https://clinicabroggio.com.br/acupuntura/"
+            }
+          ]
         },
         {
           "@type": "FAQPage",
@@ -127,12 +293,17 @@
                 "text": "Sim. A acupuntura pode ser integrada a outros recursos terapêuticos, como a fisioterapia e o Pilates, e também a tratamentos médicos em andamento. Na Clínica Broggio, quando indicado, o cuidado é planejado de forma integrada para oferecer um acompanhamento mais completo."
               }
             }
-          ]
+          ],
+          "isPartOf": {
+            "@id": "https://clinicabroggio.com.br/acupuntura/#pagina"
+          }
         }
       ]
     }
   </script>
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="../assets/brand/iso.svg">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -389,7 +560,7 @@
   <!-- ======================== /SONO BLOCK ======================== -->
 
   <!-- ======================== REVIEWS BLOCK ======================== -->
-  <section class="reviews-block">
+  <section class="reviews-block" data-nosnippet>
     <div class="reviews-grain"></div>
     <div class="reviews-inner">
 

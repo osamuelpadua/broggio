@@ -2346,6 +2346,13 @@ body::-webkit-scrollbar-thumb:hover {
   gap: 10px;
   text-decoration: none;
   color: inherit;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.site-footer-credit:hover,
+.site-footer-credit:focus-visible {
+  opacity: 1;
 }
 
 .site-footer-credit-text {
