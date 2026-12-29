@@ -42,4 +42,7 @@ body {
 .lk-rodape { margin-top: 40px; display: grid; gap: 14px; justify-items: center; font-size: 12.5px; line-height: 1.6; color: rgba(245, 241, 234, .55); }
 .lk-rodape img { height: 40px; width: auto; opacity: .9; }
 .lk-bio { max-width: 360px; font-size: 13px; line-height: 1.7; color: rgba(245, 241, 234, .7); }
+.lk-credito { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 14px; text-decoration: none; font-size: 10px; line-height: 1.4; color: rgba(255, 255, 255, .95); }
+.lk-credito img { height: 22px; opacity: 1; }
+.lk-credito:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { .lk-btn { transition: none; } .lk-btn:hover { transform: none; } }
