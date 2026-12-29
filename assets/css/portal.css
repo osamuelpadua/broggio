@@ -89,9 +89,10 @@
 
 .pt-title {
   font-family: var(--font-display);
-  font-size: 50px;
+  font-size: 36px;
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.16;
+  text-wrap: balance;
   letter-spacing: -0.01em;
   color: var(--dark);
 }
@@ -418,7 +419,7 @@
     background: linear-gradient(to left, var(--sand), var(--accent));
   }
   .pt-eyebrow { margin-bottom: 10px; }
-  .pt-title { font-size: 38px; }
+  .pt-title { font-size: 32px; }
   .pt-subtitle { margin-top: 8px; font-size: 17px; }
   .pt-intro { margin-top: 14px; max-width: 440px; font-size: 14px; line-height: 1.65; }
   .pt-social {
@@ -446,7 +447,7 @@
   .pt-main { padding: 40px 16px 56px; }
   .pt-logo { height: 60px; margin-bottom: 26px; }
   .pt-eyebrow { font-size: 11px; }
-  .pt-title { font-size: 32px; }
+  .pt-title { font-size: 27px; }
   .pt-subtitle { font-size: 15px; }
   .pt-intro { font-size: 13.5px; }
   .pt-container { row-gap: 28px; }
